@@ -1,0 +1,23 @@
+# HD texture pack (r_hdTextures 1): Quake shader -> PBR material folder under HD/ (ambientCG, CC0 = free to use and share)
+# shader                                   material                        options
+# scale = texture repeats per Quake repeat (x[,y]), tint = r,g,b, relief = depth of the cavities, diffuse = share lit by
+# explosions / the sky light, rough = roughness scale, masked = see-through (grates)
+# Shaders without a line keep their Quake look (glass, lights, logos, sky, lava, hazard trims ...).
+
+# eyetoeye
+textures/ql/flat                            ambientcg/Concrete031           scale=4         tint=0.62,0.62,0.64 diffuse=0.35 relief=1.5
+textures/ql/concrete_black                  ambientcg/Concrete042A          scale=4         tint=0.45,0.45,0.47 diffuse=0.35 relief=1.5
+textures/ql/metwall_dark                    ambientcg/MetalPlates013        scale=4         tint=0.8,0.8,0.85 diffuse=0.35 relief=1.5
+textures/base_support/metal_support2        ambientcg/Metal063              scale=2 diffuse=0.35 relief=1.5
+textures/ql/flat_pipe                       ambientcg/Metal029              scale=2         tint=1.2,1.2,1.25 diffuse=0.35 relief=1.5
+textures/ql/flat_danger                     ambientcg/PaintedMetal016       scale=4 diffuse=0.35 relief=1.5
+textures/ql/flat_brick                      ambientcg/Bricks075A            scale=4         tint=0.75,0.75,0.78 diffuse=0.35 relief=1.5
+textures/ql/flat_trim_1                     ambientcg/Metal029              scale=2 diffuse=0.35 relief=1.5
+textures/ql/flat_trim_2                     ambientcg/Metal029              scale=2 diffuse=0.35 relief=1.5
+textures/ql/flat_trim_3                     ambientcg/Metal029              scale=2 diffuse=0.35 relief=1.5
+textures/ql/flat_trim_4                     ambientcg/MetalPlates006        scale=4 diffuse=0.35 relief=1.5
+textures/ql/flat_trim_5                     ambientcg/Metal029              scale=2 diffuse=0.35 relief=1.5
+textures/base_wall/bluemetalsupport2e_rusty ambientcg/PaintedMetal006       scale=4         tint=0.75,0.85,1.0 diffuse=0.35 relief=1.5
+textures/base_floor/proto_grill             ambientcg/MetalWalkway010       scale=4         masked diffuse=0.35 relief=1.5
+textures/ql/asphalt                         ambientcg/Asphalt033            scale=4 diffuse=0.35 relief=1.5
+textures/ql/asphalt_2                       ambientcg/Asphalt033            scale=4 diffuse=0.35 relief=1.5

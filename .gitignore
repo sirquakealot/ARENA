@@ -1,0 +1,25 @@
+# Unreal build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+*.slnx
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.pdb
+
+# private / not ours: never commit
+Config/DefaultCrypto.ini
+baseq3/
+admin.key
+*.pk3
+*.bsp
+Content/PrivateQL/
+Content/MapSDF/
+HD/*/
+Tools/MoveTests/bin/
