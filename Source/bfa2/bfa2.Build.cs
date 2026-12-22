@@ -7,6 +7,8 @@ public class bfa2 : ModuleRules
 	public bfa2(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+		// files share helper names in anonymous namespaces: each file on its own
+		bUseUnity = false;
 
 		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput", "QMoveCore" });
 
